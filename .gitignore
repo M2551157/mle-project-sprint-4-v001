@@ -167,3 +167,8 @@ cython_debug/
 
 # project environment
 env_recsys_start/
+.venv-deps/
+*.partial
+.tmp/
+.tmp_*/
+!test_service.log
